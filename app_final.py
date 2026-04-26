@@ -138,7 +138,7 @@ def hist_fig(arr, hurdle, color, title, dpr_val=None, subtitle=""):
     fi_v=np.sum(valid<hurdle*100)/len(valid)*100
     p20=np.percentile(valid,20); p50=np.percentile(valid,50); p80=np.percentile(valid,80)
     fig=go.Figure()
-    fig.add_vrect(x0=min(valid)-5,x1=hurdle*100,fillcolor="#FF000011",line_width=0,
+    fig.add_vrect(x0=min(valid)-5,x1=hurdle*100,fillcolor="rgba(255, 0, 0, 0.07)",line_width=0,
                   annotation_text="FAIL zone",annotation_position="top left",
                   annotation_font_color="#DC354555",annotation_font_size=9)
     fig.add_trace(go.Histogram(x=valid,nbinsx=55,marker_color=color,
